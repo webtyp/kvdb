@@ -9,4 +9,4 @@ require (
 
 require webtyp.com/files v0.0.4
 
-require webtyp.com/calendar v0.1.0 // indirect
+require webtyp.com/calendar v0.1.1 // indirect
